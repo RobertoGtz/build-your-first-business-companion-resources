@@ -1,0 +1,9 @@
+Here is how I do this job: [rough notes]
+Deadline I promised: [day, time, time zone]
+Write a numbered procedure of at most 12 steps.
+For each step give: the action, the tool, and what I should see when it
+is done.
+Mark with CHECK every step where a mistake could reach a customer.
+Add a section "If something goes wrong" with the three likeliest
+problems and the first action for each.
+Do not add tools I did not mention. List anything that is missing.

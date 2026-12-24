@@ -1,0 +1,9 @@
+I calculated these numbers myself. Do not recalculate silently.
+Price: [ ]; variable cost: [ ]; hours per customer: [ ]
+Value of one hour: [ ]; fixed costs per month: [ ]
+Cash contribution: [ ]; economic contribution: [ ]
+Cash break-even: [ ]; economic break-even: [ ]
+1. Repeat each formula with my numbers and flag any mismatch.
+2. Explain in plain words what the two break-even numbers mean.
+3. Name the one assumption that changes the result most.
+Do not predict sales and do not recommend a price.

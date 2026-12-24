@@ -1,0 +1,9 @@
+Step I repeat: [describe it]
+Tools I already use: [list]
+Write a contract with these lines: starts when, needs, does, changes,
+who approves, what if it runs twice, how I notice a failure, how I
+recover, how I do it by hand.
+Then tell me whether this step should stay manual, and why.
+Rules: no step may send money, issue a refund or message a customer.
+Do not invent features. Write "CHECK DOCS" beside any feature I should
+confirm in the tool's help pages.

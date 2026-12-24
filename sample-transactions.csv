@@ -1,0 +1,4 @@
+order_id,customer_id,stripe_payment_id,offer_id,currency,amount_paid,amount_refunded,payment_status,fulfillment_status,test_mode,paid_at,refunded_at,run_id
+O-001,C-001,pi_TEST_A001,PILOT-2W,USD,25.00,0.00,PAID,FULFILLED,YES,2027-01-20 11:02,,DEMO-01
+O-002,C-001,pi_TEST_B002,PILOT-2W,USD,25.00,25.00,REFUNDED,CANCELED,YES,2027-01-20 11:15,2027-01-20 11:40,DEMO-01
+O-003,C-001,pi_TEST_C003,MONTH-4W,USD,50.00,25.00,PARTIALLY_REFUNDED,FULFILLED,YES,2027-02-10 09:00,2027-02-22 10:30,DEMO-01

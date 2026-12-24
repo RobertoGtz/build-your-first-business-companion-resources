@@ -1,0 +1,9 @@
+Dashboard for [period]. I calculated these numbers myself:
+[paste metric, value, how calculated]
+Rule written before the period: [paste]
+1. State whether each condition of the rule was met: yes, no, between.
+2. For the two most important numbers, give three possible explanations
+   each, including one in which I made a recording mistake.
+3. Say what this sample size cannot tell me.
+4. Name one number I am missing.
+Do not change the rule. Do not predict. Do not congratulate me.

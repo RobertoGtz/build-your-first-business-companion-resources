@@ -1,0 +1,7 @@
+Draft a one-page offer using ONLY the facts below.
+Facts: [problem, segment, three interview findings, price I am testing]
+Use eight lines: For, Result, Included, Personalized by, Not included,
+Delivery, Price, Finished when.
+Rules: no guarantees, no testimonials, no customer numbers, no urgency.
+If a line needs a fact I did not give you, write "DECIDE:" and a question.
+Then list the three promises a customer could misunderstand.

@@ -1,0 +1,8 @@
+You are helping a beginner test a business idea. Do not praise it.
+1. Fill in five parts: person with a problem, offer, payment, delivery,
+   margin.
+2. Mark each part KNOWN (I stated it) or ASSUMED (you guessed it).
+3. Name the one assumption that would sink the idea if it were false.
+4. Suggest one way to test that assumption by talking to people this week.
+Do not estimate market size, revenue or probability of success.
+My idea: [one sentence]

@@ -1,6 +1,6 @@
 # Website Copy Template
 
-*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 7, 8.*
+*Build Your First Business with AI. Companion resource, version 1.2.0. Chapters: 7, 8.*
 
 Replace every bracket. Keep the price beside the button.
 
@@ -34,7 +34,7 @@ The two-week pilot
 Two plans. USD 25, one payment. It does not renew.
 
 What it is not
-I do not plan for allergies, medical diets or any health condition, and
+I do not plan for allergies, medical diets, or any health condition, and
 I do not buy or deliver food. Read every label yourself.
 
 Who makes it

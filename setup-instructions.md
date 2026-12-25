@@ -1,6 +1,6 @@
 # Setup Instructions
 
-*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 8-14, 21.*
+*Build Your First Business with AI. Companion resource, version 1.2.0. Chapters: 8-14, 21.*
 
 ## Before you start
 
@@ -13,8 +13,8 @@
 1. Upload `firstbiz-business-tracker.xlsx` to Google Drive.
 2. Open it with Google Sheets, then choose File, Save as Google Sheets.
 3. In Share, keep general access on Restricted.
-4. Type only in the yellow cells. Do not type in Two gates, Order check, Checks, Dashboard below line 8 or Field guide: they calculate.
-5. In Dashboard, write the first day, the last day and the experiment.
+4. Type only in the yellow cells. Do not type in Two gates, Order check, Checks, Dashboard below line 9 or Field guide: they calculate.
+5. In Dashboard, write the first day, the last day, the cutoff (date and time) and the experiment.
 
 ## Connect the form
 
@@ -27,11 +27,13 @@
 2. Before you trust it, look once at an empty search: Search Rows must show "Total number of bundles: 0" and Add a Row one new row.
 3. A task has a code, not a name. Use the second scenario of Chapter 14, Find request, to open the answer, then write the lead_id.
 4. Turn the scenario off before you add a row by hand.
+5. Use one scenario for each run: clone it, choose the new form, the new tracker and the new run_id, and turn the old one off.
+6. Turn on Keep data confidential before the first real answer.
 
 ## Check that it works
 
 1. Open `firstbiz-tracker-example.xlsx`. Its Dashboard shows net payments of 50, and 3 of 4 plans on time among those due.
-2. In your own file, every line of Checks that says "Must be 0" is 0.
+2. In your own file, every line of Checks that says "Must be 0" is 0. Fill in order_hold for every order: an empty cell stops the order.
 3. Change one plan to REFUNDED in a copy. Two gates must say STOP for it, and only for it. Order check then asks you to correct the order.
 4. `firstbiz-synthetic-fixtures.xlsx` has complete invented people and the result you should see for each.
 

@@ -4,5 +4,5 @@ Amount and date: [ ]
 Write one email of at most 90 words. Include: what happened, what I did,
 the amount, when they will see it, and how to reach me.
 Rules: apologize once if it was my mistake; do not blame the customer
-or the bank; do not add offers, conditions or promises that are not in
+or the bank; do not add offers, conditions, or promises that are not in
 the policy. Mark anything you are unsure of with [CHECK].

@@ -1,6 +1,6 @@
 # Privacy Notice Template
 
-*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 7, 9, 15.*
+*Build Your First Business with AI. Companion resource, version 1.2.0. Chapters: 7, 9, 15.*
 
 **Illustrative template, not legal advice.** Change every line until it describes what you really do. Check your state's rules.
 
@@ -28,6 +28,6 @@ handled by Stripe; I never see your full card number.
 I use an AI assistant for drafts, without your name or contact details.
 I delete preferences 90 days after your last plan. Payment records are
 kept as long as tax rules require. Backup copies expire within 90 days.
-To see, correct or delete your information, write to: [address]
+To see, correct, or delete your information, write to: [address]
 I do not sell your information.
 ```

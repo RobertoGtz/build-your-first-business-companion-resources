@@ -1,6 +1,6 @@
 # Build Your First Business with AI: Companion Resources
 
-Version 1.1.0. Published by RG Nexus Editorial.
+Version 1.2.0. Published by RG Nexus Editorial.
 
 These files repeat the templates printed in the book, so you can type in them. You do not need them to use the book.
 
@@ -39,6 +39,8 @@ No file contains a real person, a real payment or a password. Prices and screens
 | `firstbiz-tracker-example.xlsx` | The tracker with the invented records of Chapter 18 (DATASET-01) | 18 |
 | `firstbiz-rehearsal-example.xlsx` | What the tracker should look like after the rehearsal (DATASET-02) | 21 |
 | `firstbiz-synthetic-fixtures.xlsx` | Invented people with complete answers, and the result each test should give | 9, 11, 13, 14, 18, 21 |
+| `practical-check-record.xlsx` | Minutes estimated and measured, and whether each dinner passed | 12-13 |
+| `deletions-list.xlsx` | Codes of deleted people and of stops, kept apart from the tracker | 9, 21 |
 | `sample-transactions.csv` | Three invented orders to practice reconciliation | 10-11, 18 |
 | `customer-profile-template.pdf` | Segment profile and clean order profile | 3, 9, 12 |
 | `weekly-plan-template.docx` | Editable plan with every part a customer needs | 12-13 |

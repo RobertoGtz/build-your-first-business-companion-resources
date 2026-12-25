@@ -1,6 +1,6 @@
 # Refund Policy Template
 
-*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 11.*
+*Build Your First Business with AI. Companion resource, version 1.2.0. Chapters: 11.*
 
 **Illustrative template, not legal advice.** Change every line until it describes what you really do. Check your state's rules.
 

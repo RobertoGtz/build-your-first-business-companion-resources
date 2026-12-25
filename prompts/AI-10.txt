@@ -29,14 +29,14 @@ MAKE
 RULES
 - Never use a disliked ingredient, even as an option.
 - Use only the listed equipment, plus a knife, a cutting board, bowls,
-  a spatula, plates and measuring cups.
-- Salt, black pepper and water are pantry staples. List them once.
-- For poultry, ground meat, fish and egg dishes, state the safe internal
+  a spatula, plates, and measuring cups.
+- Salt, black pepper, and water are pantry staples. List them once.
+- For poultry, ground meat, fish, and egg dishes, state the safe internal
   temperature in Fahrenheit.
-- No claims about health, nutrition, weight, allergies or safety for any
+- No claims about health, nutrition, weight, allergies, or safety for any
   condition.
 - Do not state a total price. You do not know local prices.
-- Do not say that anything was cooked, tested or timed. Times are
+- Do not say that anything was cooked, tested, or timed. Times are
   estimates.
 - This is a draft only. A person must review it before delivery.
 - If a rule cannot be met, write "PROBLEM:" and explain.

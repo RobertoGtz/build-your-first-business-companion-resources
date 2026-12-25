@@ -1,6 +1,6 @@
 # Test Record
 
-*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 21.*
+*Build Your First Business with AI. Companion resource, version 1.2.0. Chapters: 21.*
 
 One record for each test, and one for each part. The workbook acceptance-tests.xlsx holds the same fields.
 
@@ -19,6 +19,7 @@ Actual result: [what you saw]
 Verdict: [PASS / FAIL / NOT RUN / NOT VERIFIED / NOT APPLICABLE]
 Reason, if it is not PASS: [ ]
 Evidence: [screenshot or row, with date and place; OBSERVED or SIMULATED]
+Version: [tracker, form, or file that you tested]
 Afterward: [ ]
 Scope: one payment, one customer, one full refund
 What this does not show: [ ]
@@ -41,6 +42,7 @@ Actual result: [what you saw]
 Verdict: [PASS / FAIL / NOT RUN / NOT VERIFIED / NOT APPLICABLE]
 Reason, if it is not PASS: [ ]
 Evidence: [screenshot or row, with date and place; OBSERVED or SIMULATED]
+Version: [tracker, form, or file that you tested]
 Afterward: nothing to clean; keep the rows with the run
 Scope: one payment, one customer, one full refund
 What this does not show: how a live refund reaches a bank

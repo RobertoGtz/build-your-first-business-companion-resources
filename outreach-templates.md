@@ -1,6 +1,6 @@
 # Outreach Templates
 
-*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 4, 16, 17.*
+*Build Your First Business with AI. Companion resource, version 1.2.0. Chapters: 4, 16, 17.*
 
 Send one message and at most one follow-up. Write only to people who may hear from you, and stop at the first no. Every message needs your real name, the price, a postal address where the law asks for one, and an easy way out.
 

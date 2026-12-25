@@ -4,5 +4,5 @@ Write a customer profile for this ONE segment with four parts:
 job, pains, gains, current workaround. Two lines per part.
 After each line add the question about PAST behavior that would test it.
 Label every line HYPOTHESIS.
-Do not invent a name, photo, age, income or quote.
+Do not invent a name, photo, age, income, or quote.
 Then list two kinds of people I should NOT include, and why.

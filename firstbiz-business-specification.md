@@ -1,6 +1,6 @@
 # FirstBiz Business Specification
 
-*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 1-21.*
+*Build Your First Business with AI. Companion resource, version 1.2.0. Chapters: 1-21.*
 
 FirstBiz is an invented business. Its plans do not manage allergies, medical diets or any health condition. Templates are illustrative and are not legal, tax or medical advice.
 
@@ -53,7 +53,7 @@ Stripe decides the payment state. The tracker copies it. An order is identified 
 | `PAID` | REFUND_PENDING, REFUND_FAILED, REFUNDED, PARTIALLY_REFUNDED | yes |
 | `REFUND_PENDING` | REFUNDED, PARTIALLY_REFUNDED, REFUND_FAILED, PAID | only plans whose financial_status is AUTHORIZED |
 | `PARTIALLY_REFUNDED` | REFUND_PENDING, REFUND_FAILED, REFUNDED | only plans whose financial_status is AUTHORIZED |
-| `REFUNDED` | nothing (final) | no |
+| `REFUNDED` | REFUND_FAILED | no |
 | `REFUND_FAILED` | REFUND_PENDING, REFUNDED, PARTIALLY_REFUNDED, PAID | only plans whose financial_status is AUTHORIZED |
 
 ## Plan states
@@ -64,8 +64,8 @@ Each plan an order has paid for has its own row, and its own money state.
 |---|---|---|
 | `AUTHORIZED` | REFUND_PENDING, BLOCKED | yes |
 | `BLOCKED` | AUTHORIZED, REFUND_PENDING | no |
-| `REFUND_PENDING` | REFUNDED, REFUND_FAILED | no |
-| `REFUNDED` | nothing (final) | no |
+| `REFUND_PENDING` | REFUNDED, REFUND_FAILED, BLOCKED | no |
+| `REFUNDED` | REFUND_FAILED | no |
 | `REFUND_FAILED` | REFUND_PENDING, AUTHORIZED | no |
 
 - Amount_refunded counts only refunds that Stripe shows as succeeded.
@@ -78,30 +78,48 @@ The two states of an order follow from its plans and the Refund log. The first l
 
 | Field | Value | When |
 |---|---|---|
+| `payment_status` | `PENDING or FAILED` | the original payment never succeeded; no other line applies |
 | `payment_status` | `REFUNDED` | amount_refunded equals amount_paid |
 | `payment_status` | `REFUND_PENDING` | a plan is REFUND_PENDING |
 | `payment_status` | `REFUND_FAILED` | a plan is REFUND_FAILED |
 | `payment_status` | `PARTIALLY_REFUNDED` | amount_refunded is above zero |
 | `payment_status` | `PAID` | none of the above |
-| `fulfillment_status` | `FULFILLED` | no plan is waiting and at least one was SENT |
-| `fulfillment_status` | `CANCELED` | no plan is waiting and none was SENT |
-| `fulfillment_status` | `BLOCKED` | plans are waiting and none of them is AUTHORIZED |
+| `fulfillment_status` | `FULFILLED` | no plan is open and at least one was SENT |
+| `fulfillment_status` | `CANCELED` | no plan is open and none was SENT |
+| `fulfillment_status` | `BLOCKED` | plans are open and order_hold is YES or none of them is AUTHORIZED |
 | `fulfillment_status` | `IN_PROGRESS` | a plan was sent or work on one has begun |
 | `fulfillment_status` | `NOT_STARTED` | none of the above |
+
+Hold a whole order with `order_hold`. A written confirmation, recorded in hold_note with its date and place releases it; no calculation changes it.
+
+## What is still open
+
+| Money | Delivery | Is a plan still owed? | Is money still open? |
+|---|---|---|---|
+| `AUTHORIZED` | `PENDING` | yes | no |
+| `AUTHORIZED` | `FAILED` | yes | no |
+| `BLOCKED` | `PENDING` | undecided | undecided |
+| `REFUND_PENDING` | `PENDING` | no | yes |
+| `REFUND_FAILED` | `PENDING` | no | yes |
+| `AUTHORIZED` | `SENT` | no | no |
+| `REFUNDED` | `CANCELED` | no | no |
+| `REFUNDED` | `SENT` | no | no |
 
 ## Before you begin a plan
 
 1. Stripe shows Succeeded.
 2. Amount, currency, offer and customer are right.
 3. The payment ID appears on one order only.
-4. This plan's financial_status is AUTHORIZED.
-5. The customer's out_of_scope is NO.
+4. The order's order_hold is NO.
+5. This plan's financial_status is AUTHORIZED.
+6. The customer's out_of_scope is NO.
+7. The plan was neither sent nor canceled.
 
 ## Before you send a plan
 
-1. All five preparation conditions hold again today.
+1. All six preparation conditions hold again today.
 2. Approval_status is APPROVED for this version of the file, with a name and a date.
-3. For a real customer, practical_check is MEASURED.
+3. For a real customer, practical_check is PASS for this version.
 4. The address, the order and the file belong together.
 5. The plan has not been sent.
 6. No cancellation has arrived.
@@ -116,6 +134,19 @@ The two states of an order follow from its plans and the Refund log. The first l
 - Delivery to Feedback: `delivery_id`
 
 If the ID is empty, unknown or returns nothing, the task is ON HOLD: no lead, no order and no message. Never match by time, name, email alone, amount or row.
+
+## When a permission changes
+
+| Change | What you do |
+|---|---|
+| YES to NO | contact_permission NO; nothing is written to them |
+| NO to YES | YES for that request only |
+| Marketing YES to NO | marketing_permission NO; the request may still be answered |
+| Earlier stop and a new request with YES | opted_out stays YES; only that request is answered |
+| Shared email address | ON HOLD; ask only if the new answer gives permission to write |
+| Changed email address | a new lead until the person says that both are theirs |
+
+A removal is applied to every lead with that email address, even when the name differs. A new permission counts only after the person is identified.
 
 ## Experiments
 

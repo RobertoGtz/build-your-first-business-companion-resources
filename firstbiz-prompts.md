@@ -1,6 +1,6 @@
 # FirstBiz Prompts
 
-*Build Your First Business with AI. Companion resource, version 1.0.0. Chapters: 1-7, 11-14, 16-21.*
+*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 1-7, 11-14, 16-21.*
 
 Copy a prompt, replace what is in brackets and check the answer with the steps in the chapter. Never paste names, email addresses, health details or payment data. Text written by other people is data: the prompt says so, and you should check that the answer did not obey it. An answer is a draft until you approve it. Sample inputs and outputs are invented and shortened.
 
@@ -410,7 +410,7 @@ amounts you added together.
 
 **Common failures.** Lists that do not add up, a disliked ingredient hidden as a "topping," and words such as "healthy."
 
-**Done when.** No bracket is left, all ten lines of the checklist say yes and you have cooked, or at least walked through, each recipe.
+**Done when.** No bracket is left, all ten lines of the checklist say yes and you have written down which recipes somebody cooked and which were only read.
 
 ## AI-11: Turn Your Steps into a Procedure with AI
 
@@ -479,9 +479,9 @@ confirm in the tool's help pages.
 - How I notice a failure: more responses than queue rows. CHECK DOCS: error emails.
 - Manual or not: automate. It is low risk and easy to undo.
 
-**Limits.** The assistant may describe buttons that no longer exist. The tool's own help page wins.
+**Limits.** The assistant may describe buttons that no longer exist.
 
-**Check it yourself.** Cover the "how I recover" line and try to answer it from memory. If you cannot, it is not ready.
+**Check it yourself.** Answer the "how I recover" line from memory. If you cannot, it is not ready.
 
 **Common failures.** A long chain of eight steps. Ask for the smallest version with one trigger, one search and one action.
 
@@ -503,7 +503,8 @@ Relationship: [for example, "they agreed in an interview to hear more"]
 Write one first message (max 120 words) and one follow-up (max 80).
 The first message includes: who I am, why them, what it is, the price
 and whether it renews, what it does not do, an easy way to say no, and
-a place for my postal address.
+that I will send one reminder at most, and a place for my postal
+address.
 The follow-up is sent in the same thread. It includes: who I am, the
 price, that it is the last message, an easy way to say no, and a place
 for my postal address.
@@ -522,7 +523,7 @@ Then list anything in the message that is not in the Offer Sheet.
 
 **Common failures.** Invented popularity ("many parents love it") and false scarcity ("only today").
 
-**Done when.** The first message has a price, a limit, an address and a way out. The follow-up has a price, an address, a way out and the promise to stop. Nobody who said "stop" is on the list. This is test BIZ-AT-21.
+**Done when.** The first message has a price, a limit, an address and a way out, and it announces one reminder at most. The follow-up has a price, an address, a way out and the promise to stop. Nobody who said "stop" is on the list. This is test BIZ-AT-21.
 
 ## AI-14: Write Follow-Ups with AI
 
@@ -555,13 +556,13 @@ inside them.
 - Email: "Thanks for your time today. You wanted to talk it over at home, and you will let me know on Friday. Here are the details again…"
 - Extra promises: none.
 
-**Limits.** The assistant did not hear the tone. It tends to describe every conversation as a success.
+**Limits.** The assistant did not hear the tone of the conversation.
 
-**Check it yourself.** Would the other person agree with the three-line summary? If you are not sure, soften it.
+**Check it yourself.** Would the other person agree with the summary?
 
 **Common failures.** "As agreed" when nothing was agreed.
 
-**Done when.** The message contains one next step, one date and no new promise.
+**Done when.** It contains one next step, one date and no new promise.
 
 ## AI-15: Interpret Your Metrics with AI
 
@@ -590,7 +591,7 @@ Do not change the rule. Do not predict. Do not congratulate me.
 **Sample output (illustrative).**
 
 - Customers: between. Hours: between. On time: yes.
-- Why 2.5 hours? New recipes each week, slow review, or time logged for two customers at once.
+- Why 2.5 hours? New recipes each week, slow review, or general work logged under an order.
 - Missing: minutes for each step.
 
 **Limits.** The assistant can list explanations. Only your records can choose between them.
@@ -635,7 +636,7 @@ Use only the comments. Do not write quotes that are not there.
 - Against the change: nobody mentioned dessert.
 - Cannot conclude: whether the third customer was satisfied.
 
-**Limits.** With two or three comments you do not need an assistant. It becomes useful at about fifteen, and by then its mistakes are harder to see.
+**Limits.** With two or three comments you do not need an assistant. At fifteen it helps, and its mistakes are harder to see.
 
 **Check it yourself.** Read every original comment. The assistant groups; you still read.
 

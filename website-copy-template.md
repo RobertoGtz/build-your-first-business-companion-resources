@@ -1,6 +1,6 @@
 # Website Copy Template
 
-*Build Your First Business with AI. Companion resource, version 1.0.0. Chapters: 7, 8.*
+*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 7, 8.*
 
 Replace every bracket. Keep the price beside the button.
 

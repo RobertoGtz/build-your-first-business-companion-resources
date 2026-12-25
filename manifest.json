@@ -1,230 +1,243 @@
 {
-  "pack": "Build-Your-First-Business-with-AI-Companion-Resources-v1.0.0",
+  "pack": "Build-Your-First-Business-with-AI-Companion-Resources-v1.1.0",
   "book": "Build Your First Business with AI",
-  "version": "1.0.0",
-  "built": "2026-12-23",
+  "version": "1.1.0",
+  "built": "2026-12-24",
   "status": "PUBLIC_RELEASE",
-  "archive": "resources/dist/Build-Your-First-Business-with-AI-Companion-Resources-v1.0.0.zip",
-  "public_url": "https://github.com/RobertoGtz/build-your-first-business-companion-resources/releases/download/v1.0.0/Build-Your-First-Business-with-AI-Companion-Resources-v1.0.0.zip",
-  "spec_sha256": "79b8e1386252792bd03c2a24952450c478bf66b52bea25f966e2a83a56d5a271",
+  "archive": "resources/dist/Build-Your-First-Business-with-AI-Companion-Resources-v1.1.0.zip",
+  "public_url": "https://github.com/RobertoGtz/build-your-first-business-companion-resources/releases/download/v1.1.0/Build-Your-First-Business-with-AI-Companion-Resources-v1.1.0.zip",
+  "previous_public_version": "1.0.0, unchanged",
+  "spec_sha256": "d6f6c644447473b6321c703b8d0be675fe2f6e120d334428309b14c8bbb424d8",
   "functional_execution": "NOT_VERIFIED",
-  "formula_cells_checked_against_the_book": 105,
+  "formula_cells_checked_against_the_book": 122,
   "files": [
     {
       "filename": "README.md",
       "purpose": "Start here: what each file is for",
       "chapters": "all",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "README.md"
       ],
-      "bytes": 4443,
-      "sha256": "c4de7136ed3b892b23d8d57a063b19c7df6b5f3923d4edb7c810ef42d9ec2db1"
+      "bytes": 4634,
+      "sha256": "edb3a4b954744b0768909f98fe69de0a30131d4074f05fa14dbb7510dc6f8f1b"
     },
     {
       "filename": "setup-instructions.md",
       "purpose": "Put the tracker in Google Sheets and check it",
       "chapters": "8-14, 21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "setup-instructions.md"
       ],
-      "bytes": 1766,
-      "sha256": "014726887bcd83618ac8061d5f577faa2f0b24a46b64d903d4b1e75381fe3cfc"
+      "bytes": 2417,
+      "sha256": "fceb9f4734ba1c0ffe4c490a566a50de9f2dcb509d349aefdba72e5145f91501"
     },
     {
       "filename": "chapter-to-resource-map.md",
       "purpose": "Which file goes with which chapter",
       "chapters": "all",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "chapter-to-resource-map.md"
       ],
-      "bytes": 3931,
-      "sha256": "ac9c7fdef60afeaee36e28da8987f8a0c109def78d9e5a0f8c6d303d328aa51d"
+      "bytes": 4169,
+      "sha256": "e66fc8f42787488fb8a16cbb173dd0e7f263550a74f29692a53efa24c4109459"
     },
     {
       "filename": "firstbiz-business-specification.md",
       "purpose": "The facts of the example business in one place",
       "chapters": "1-21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "firstbiz-business-specification.md"
       ],
-      "bytes": 4306,
-      "sha256": "4ad22ee98217a6b29cc4d460f0b75c5f249588adf74bff3760829a4afe61d5a5"
+      "bytes": 6703,
+      "sha256": "7ebd7e3162a8174021b85b898cf7bf4a6697a261eea160860ad6b57c1e78cbbd"
     },
     {
       "filename": "firstbiz-build-guide.pdf",
       "purpose": "What to have at the end of each chapter",
       "chapters": "1-21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "firstbiz-build-guide.pdf"
       ],
-      "bytes": 61035,
-      "sha256": "02a5c8ac04ae653e160ceea13becd2f59704513b2a0c81693b6785e617141ea0"
+      "bytes": 61280,
+      "sha256": "c97ca9652b3d436c5a89946176ccd66cf4246a254a63d6e3d0c89762d694879e"
     },
     {
       "filename": "firstbiz-prompts.md",
       "purpose": "The eighteen AI prompts, ready to copy",
       "chapters": "1-7, 11-14, 16-21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "firstbiz-prompts.md"
       ],
-      "bytes": 31031,
-      "sha256": "3bef773abe274e9c6c46dc1303d2a861356ebe5ffcddabbb30544ccbe3f587e8"
+      "bytes": 30970,
+      "sha256": "30eaaadd0c57c6117f5930fde6b604ce8a3335b69a3fbcf4b419f382de05795e"
     },
     {
       "filename": "business-idea-workbook.xlsx",
       "purpose": "Describe an idea, score problems and compare segments",
       "chapters": "1-3",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "business-idea-workbook.xlsx"
       ],
       "bytes": 6320,
-      "sha256": "3698640114b029675dd0fb807ec471af6e29667a0daa49908eb2163f1f016fef"
+      "sha256": "bcb10077b57cbdfec9bcea00b0cf1c1b28d41ab84c761219fed655a356ff74af"
     },
     {
       "filename": "customer-discovery-worksheet.pdf",
       "purpose": "Hypotheses, rule and notes for interviews",
       "chapters": "2-4",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "customer-discovery-worksheet.pdf"
       ],
       "bytes": 57546,
-      "sha256": "c3c1a5e9a73c4c26158ea5fbc7fa1869fcce77162364f0b21c417b47681a3873"
+      "sha256": "54977697a3b1ffda941885a63d5c28690058c8c7e457b5f28b2c537b42896253"
     },
     {
       "filename": "interview-guide.pdf",
       "purpose": "Invitation, permission script and questions",
       "chapters": "4",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "interview-guide.pdf"
       ],
-      "bytes": 56944,
-      "sha256": "0a74fee136755f8a67ae4c671cc0ace94dac4415c25dca5d8c8592045bc141b2"
+      "bytes": 56949,
+      "sha256": "b1b37c822ecc96f476d0dc53b2fa48b0cfbad29a2164d663f906be4fcfc4606b"
     },
     {
       "filename": "validation-scorecard.xlsx",
       "purpose": "Count interview results against the rule",
       "chapters": "4",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "validation-scorecard.xlsx"
       ],
-      "bytes": 6397,
-      "sha256": "ef7b91bba3cfb718f735787977e5f8e8e15e00af0506c7b4e421306f5235a3d9"
+      "bytes": 6546,
+      "sha256": "7266dbfef567b347c8e4827320ff5698055e304ff7e836ee0e6f1cabe71e2af8"
     },
     {
       "filename": "offer-template.docx",
       "purpose": "The one-page Offer Sheet, blank and completed",
       "chapters": "5",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "offer-template.docx"
       ],
       "bytes": 11276,
-      "sha256": "0f8a798175295b60617fa03b776f1c2fff7392bd79fc78c2c89a43aaa691b9ed"
+      "sha256": "52e315b49ff1a70939ca67484ab45f64b3ef921a7eb426779054c7a5930c877c"
     },
     {
-      "filename": "pricing-and-break-even-calculator.xlsx",
+      "filename": "pricing-and-break-even.xlsx",
       "purpose": "Contribution, break-even, overhead, scenarios, sensitivity and refunds",
       "chapters": "6",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "pricing-calculator.xlsx",
-        "break-even-calculator.xlsx"
+        "break-even-calculator.xlsx",
+        "pricing-and-break-even-calculator.xlsx"
       ],
       "bytes": 6965,
-      "sha256": "c9ebe63329bb2c2841da2c834c701d55cbacf520c08d181ff45db727fba6e298"
+      "sha256": "e2b4c95c3cc1e76ce9bb0f027a4277549003d028c8307b7df2743c8a59d9f084"
     },
     {
       "filename": "startup-budget.xlsx",
       "purpose": "Monthly and one-time costs",
       "chapters": "6",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "startup-budget.xlsx"
       ],
       "bytes": 5096,
-      "sha256": "9626daf0c9da3ff65ee4b45a9052cc9e246027b57a9fe1029ec91e6b82409716"
+      "sha256": "661ea439f1248544eeaedf9d264902072296399218a3c45fb29cf8b0f5ee1af2"
     },
     {
       "filename": "website-copy-template.md",
       "purpose": "Text of an honest one-page site",
       "chapters": "7-8",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "website-copy-template.md"
       ],
       "bytes": 1461,
-      "sha256": "9d92353f2ac66be22352b0a36ccc78b73f2650a44329ed3011efca322fafba2a"
+      "sha256": "85f1668db84f74831554665ee90f13d217ff8f0f8aa55255bd34a011706e235a"
     },
     {
       "filename": "privacy-notice-template.md",
       "purpose": "Illustrative privacy notice",
       "chapters": "7, 9, 15",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "privacy-notice-template.md"
       ],
-      "bytes": 1204,
-      "sha256": "e9e70d7179943a820522a1045bb5355c2d2843e72f0ec4d1ea0ac80152d120ae"
+      "bytes": 1411,
+      "sha256": "2a6d9e43d23bf06a7dd90693fb0719e7bacebd4805f8f80a202a94d7312a70bb"
     },
     {
       "filename": "refund-policy-template.md",
       "purpose": "Illustrative refund policy",
       "chapters": "11",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "refund-policy-template.md"
       ],
-      "bytes": 1320,
-      "sha256": "66dd768eca6b218d2dfb73f1b26d338b3655e3b78c8ba4fa9263dcab415ced7e"
+      "bytes": 1564,
+      "sha256": "d4fb5aae06d5d18b2bc499d9f46db2c944b580d6ff858627b6c7f67efaa04f7b"
     },
     {
       "filename": "firstbiz-business-tracker.xlsx",
-      "purpose": "Blank tracker: five core tabs, work queue, time log, send gate, checks and dashboard",
+      "purpose": "Blank tracker: five core tabs, form responses, refund log, work queue, time log, two gates, checks and dashboard",
       "chapters": "9-14, 18, 21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "firstbiz-business-tracker.xlsx"
       ],
-      "bytes": 39498,
-      "sha256": "391c700e49fb12e19efbb5dd900d5b88a440cacd5b193f3987a16124f5198db1"
+      "bytes": 51242,
+      "sha256": "6785f5831e736e3d1e2fae0cedad1b7c4115a2714fecaa43abb4fff95ad3346d"
     },
     {
       "filename": "firstbiz-tracker-example.xlsx",
       "purpose": "The tracker with the invented records of Chapter 18 (DATASET-01)",
       "chapters": "18",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "firstbiz-tracker-example.xlsx"
       ],
-      "bytes": 34810,
-      "sha256": "58056a2a6cdab3c3a33620d9f92d64af86e61178e6f03d615c27f3b584e8236a"
+      "bytes": 46128,
+      "sha256": "fcda5fcd4eb76526c6387792336441ac802aecf34cadaafa5301238871bf1fba"
     },
     {
       "filename": "firstbiz-rehearsal-example.xlsx",
       "purpose": "What the tracker should look like after the rehearsal (DATASET-02)",
       "chapters": "21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "firstbiz-rehearsal-example.xlsx"
       ],
-      "bytes": 34088,
-      "sha256": "e8e0024ff06c50749c65995324404ef50f7830017de6fb024e0e406d416923a6"
+      "bytes": 45219,
+      "sha256": "9a4e41f57bbe5b3d849270542b6c2af4f72c2ece1368aa15bfe6d7fa0522617b"
+    },
+    {
+      "filename": "firstbiz-synthetic-fixtures.xlsx",
+      "purpose": "Invented people with complete answers, and the result each test should give",
+      "chapters": "9, 11, 13, 14, 18, 21",
+      "version": "1.1.0",
+      "covers": [
+        "firstbiz-synthetic-fixtures.xlsx"
+      ],
+      "bytes": 8187,
+      "sha256": "d97c73e55fbfe3e75c1885ece28e82bb9c89529ba93673ec4869b8e4592b8f03"
     },
     {
       "filename": "sample-transactions.csv",
       "purpose": "Three invented orders to practice reconciliation",
       "chapters": "10-11, 18",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "sample-transactions.csv"
       ],
@@ -235,18 +248,18 @@
       "filename": "customer-profile-template.pdf",
       "purpose": "Segment profile and clean order profile",
       "chapters": "3, 9, 12",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "customer-profile-template.pdf"
       ],
-      "bytes": 55555,
-      "sha256": "297f7b757edf972fe8f495a2a647f890b9a102b5714dd3dc7ea733e9a79e110e"
+      "bytes": 55550,
+      "sha256": "8736355cb3782e784b551107b3437aba859b2b7a12020cf14ccd078929feae86"
     },
     {
       "filename": "prompts/AI-01.txt",
       "purpose": "Prompt AI-01 as plain text",
       "chapters": "1",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-01.txt"
       ],
@@ -257,7 +270,7 @@
       "filename": "prompts/AI-02.txt",
       "purpose": "Prompt AI-02 as plain text",
       "chapters": "2",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-02.txt"
       ],
@@ -268,7 +281,7 @@
       "filename": "prompts/AI-03.txt",
       "purpose": "Prompt AI-03 as plain text",
       "chapters": "3",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-03.txt"
       ],
@@ -279,7 +292,7 @@
       "filename": "prompts/AI-04.txt",
       "purpose": "Prompt AI-04 as plain text",
       "chapters": "4",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-04.txt"
       ],
@@ -290,7 +303,7 @@
       "filename": "prompts/AI-05.txt",
       "purpose": "Prompt AI-05 as plain text",
       "chapters": "4",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-05.txt"
       ],
@@ -301,7 +314,7 @@
       "filename": "prompts/AI-06.txt",
       "purpose": "Prompt AI-06 as plain text",
       "chapters": "5",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-06.txt"
       ],
@@ -312,7 +325,7 @@
       "filename": "prompts/AI-07.txt",
       "purpose": "Prompt AI-07 as plain text",
       "chapters": "6",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-07.txt"
       ],
@@ -323,7 +336,7 @@
       "filename": "prompts/AI-08.txt",
       "purpose": "Prompt AI-08 as plain text",
       "chapters": "7",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-08.txt"
       ],
@@ -334,7 +347,7 @@
       "filename": "prompts/AI-09.txt",
       "purpose": "Prompt AI-09 as plain text",
       "chapters": "11",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-09.txt"
       ],
@@ -345,7 +358,7 @@
       "filename": "prompts/AI-10.txt",
       "purpose": "Prompt AI-10 as plain text",
       "chapters": "12",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-10.txt"
       ],
@@ -356,7 +369,7 @@
       "filename": "prompts/AI-11.txt",
       "purpose": "Prompt AI-11 as plain text",
       "chapters": "13",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-11.txt"
       ],
@@ -367,7 +380,7 @@
       "filename": "prompts/AI-12.txt",
       "purpose": "Prompt AI-12 as plain text",
       "chapters": "14",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-12.txt"
       ],
@@ -378,18 +391,18 @@
       "filename": "prompts/AI-13.txt",
       "purpose": "Prompt AI-13 as plain text",
       "chapters": "16",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-13.txt"
       ],
-      "bytes": 704,
-      "sha256": "a8ec3da9a73cbc8d9f03e6e0dcfc4b5e9f779d56a23941998f02b5e4d75b00e1"
+      "bytes": 747,
+      "sha256": "ec0573dacaeb5113843933dc6e4e58e2ddf17c732de139610235936d29a353ea"
     },
     {
       "filename": "prompts/AI-14.txt",
       "purpose": "Prompt AI-14 as plain text",
       "chapters": "17",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-14.txt"
       ],
@@ -400,7 +413,7 @@
       "filename": "prompts/AI-15.txt",
       "purpose": "Prompt AI-15 as plain text",
       "chapters": "18",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-15.txt"
       ],
@@ -411,7 +424,7 @@
       "filename": "prompts/AI-16.txt",
       "purpose": "Prompt AI-16 as plain text",
       "chapters": "19",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-16.txt"
       ],
@@ -422,7 +435,7 @@
       "filename": "prompts/AI-17.txt",
       "purpose": "Prompt AI-17 as plain text",
       "chapters": "20",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-17.txt"
       ],
@@ -433,7 +446,7 @@
       "filename": "prompts/AI-18.txt",
       "purpose": "Prompt AI-18 as plain text",
       "chapters": "21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "prompts/AI-18.txt"
       ],
@@ -444,84 +457,84 @@
       "filename": "weekly-plan-template.docx",
       "purpose": "Editable plan with every part a customer needs",
       "chapters": "12-13",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "weekly-plan-template.docx"
       ],
-      "bytes": 11968,
-      "sha256": "d36389738549f4ad757679ad50d2eee79b7f4523689fa3e4143cb417443153f2"
+      "bytes": 11967,
+      "sha256": "3003bca30298904b3789b00beedf88bdc9148b098c64c4a15d84f827125725cf"
     },
     {
       "filename": "defective-plan-example.pdf",
       "purpose": "A draft with mistakes to find and reject",
       "chapters": "12",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "defective-plan-example.pdf"
       ],
-      "bytes": 60317,
-      "sha256": "2ca0004c8901f0285e6a45f66dbe32cdcdf30d50ff8d6731e5b568f95d46903e"
+      "bytes": 60318,
+      "sha256": "acb0bbdd004e24dde3624df1ffe89021efc36b858cc24f93402da86309cb25ff"
     },
     {
       "filename": "customer-emails.md",
       "purpose": "Confirmation, delivery and late-plan emails",
       "chapters": "11, 13, 17",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "customer-emails.md"
       ],
-      "bytes": 1212,
-      "sha256": "fbafa92bccc742bb0e24228d2dd7a885d830332582a2e8750980edbd0dde46d5"
+      "bytes": 1423,
+      "sha256": "4a554e7faac051999c15ab54b22d719ac038eda3d65cc6af856d754632e558b8"
     },
     {
       "filename": "outreach-templates.md",
       "purpose": "First message, follow-up and interview invitation",
       "chapters": "4, 16",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "outreach-templates.md"
       ],
-      "bytes": 1604,
-      "sha256": "0303ae703f75b84cda2e8fd6f4ff360f4a5b9d771be90277cf58b8aa726c1616"
+      "bytes": 1646,
+      "sha256": "7506a2269f7d731ed50a690c9dae38b82ebec919a04394fa0d1bc445847b6dfd"
     },
     {
       "filename": "data-deletion-checklist.pdf",
       "purpose": "Every place that holds data, with one word for each",
       "chapters": "9, 21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "data-deletion-checklist.pdf"
       ],
-      "bytes": 59440,
-      "sha256": "4688d91febb0b484873fec20ecd2a8fe5851da889d7458df42769ea3e7927810"
+      "bytes": 61949,
+      "sha256": "348805b5d32b3e963e916000819060dfc7b609714f3c2ce05c2d307b13b6e7e3"
     },
     {
       "filename": "backup-and-restore-checklist.pdf",
       "purpose": "The four parts of a real restore",
       "chapters": "9, 21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "backup-and-restore-checklist.pdf"
       ],
-      "bytes": 52854,
-      "sha256": "d6cd0ded6a4b10c7361d36902eb50a1b05a98bad019ad788f6044e59d7044639"
+      "bytes": 52919,
+      "sha256": "454ed8e8c0e764145e5593cbec360f847a72000241f469d50c8ec221e12997ec"
     },
     {
       "filename": "test-record-template.md",
       "purpose": "The evidence record, blank and completed",
       "chapters": "21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "test-record-template.md"
       ],
-      "bytes": 1363,
-      "sha256": "c05ed5bcb0c28f4d60d5ce7a6d84448eb427467da3ab9fae20bab8c0021acea2"
+      "bytes": 1505,
+      "sha256": "615e524e0a0f2e2a0b87754a7b4b8a4b61ac1681fa2c2b9fb5b0d026736df75f"
     },
     {
       "filename": "weekly-dinner-plan-prompt.txt",
       "purpose": "The product prompt (AI-10) as plain text",
       "chapters": "12",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "weekly-dinner-plan-prompt.txt"
       ],
@@ -532,122 +545,122 @@
       "filename": "sample-weekly-dinner-plan.pdf",
       "purpose": "A complete invented product, as a customer would see it",
       "chapters": "12",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "sample-weekly-dinner-plan.pdf"
       ],
-      "bytes": 64102,
-      "sha256": "aaba373b44942c1e4ff9ebe36c354a06a2766ce4f66281f7c40fadc40b9a390b"
+      "bytes": 64095,
+      "sha256": "76ea4edd54b363cbdef773d9dbd3bfecb747ddf84bb29e5e8839ccee5faa1773"
     },
     {
       "filename": "delivery-checklist.pdf",
-      "purpose": "Eligibility, ten-line review and weekly procedure",
+      "purpose": "The two gates, ten-line review and weekly procedure",
       "chapters": "12-13",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "delivery-checklist.pdf"
       ],
-      "bytes": 67092,
-      "sha256": "1d28815d78c9453f18987a1ab172343a4246789479ffd7dda3889af4f2e5c199"
+      "bytes": 68856,
+      "sha256": "b1ca2225c48a0dfbefd004d7cd2493981bae1b548e76a9c2111289f3c61d8ee3"
     },
     {
       "filename": "automation-contracts.md",
       "purpose": "What each automation does, and how to recover",
       "chapters": "14",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "automation-contracts.md"
       ],
-      "bytes": 4761,
-      "sha256": "f639d8cfc7c132ed701efa742d14e9d1d46850792f18458a838aece6c5d4d967"
+      "bytes": 5528,
+      "sha256": "9b9ad763817bb027bca20c0bf8314f5f0cb0ae98048d68407712831ce50e32a4"
     },
     {
-      "filename": "acquisition-experiment.xlsx",
-      "purpose": "Funnel, contact list by code and rule",
-      "chapters": "16",
-      "version": "1.0.0",
+      "filename": "acquisition-experiments.xlsx",
+      "purpose": "Funnel, contact list by code, and the rules of EXP-02 and EXP-03",
+      "chapters": "16, 18",
+      "version": "1.1.0",
       "covers": [
         "acquisition-experiment.xlsx"
       ],
-      "bytes": 6851,
-      "sha256": "2d36c584ea0ba85074e74c3c008b3e6d84aba2787c1e5135462155c9edf95fcd"
+      "bytes": 8266,
+      "sha256": "aeb86411fba9c353fcf87dcf76604669d7dba7c23e02c995cb1d0b2245c7f5b0"
     },
     {
       "filename": "sales-conversation-guide.pdf",
       "purpose": "Conversation, honest answers and written confirmation",
       "chapters": "17",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "sales-conversation-guide.pdf"
       ],
-      "bytes": 62142,
-      "sha256": "59ac6eb760363d986b177d76ba2269ea077c816619336786fb09a53533dfc072"
+      "bytes": 62238,
+      "sha256": "3a35989b195b8c858bd5da909c5568683e3a44aac701cbd8cbd5e2a1cddbbfc5"
     },
     {
       "filename": "customer-feedback-template.docx",
       "purpose": "Five questions and one record",
       "chapters": "19",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "customer-feedback-template.docx"
       ],
       "bytes": 11306,
-      "sha256": "f00d6d17735084b1f05d48dfa7dd280b871dfce8f96522f8bb0d7c8f782a38a4"
+      "sha256": "b90fa6ae5a2d724def7ad9a43ca495c38b82ca7e75203de1fc524763a244abc5"
     },
     {
       "filename": "business-metrics-dashboard.xlsx",
-      "purpose": "Nine metrics, blank and completed",
+      "purpose": "Ten metrics, blank and completed",
       "chapters": "18",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "business-metrics-dashboard.xlsx"
       ],
-      "bytes": 5008,
-      "sha256": "8ae98e57ac761c3cbda3ac21c8f1f809e06333e5f2708cb363e00411a6e37db7"
+      "bytes": 5516,
+      "sha256": "eef2bdb69fd83677adbe07f49f99ff34a0a32c7195ade8deddb8270cfffcd53a"
     },
     {
       "filename": "decision-record-template.docx",
       "purpose": "One-page decision, blank and completed",
       "chapters": "20",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "decision-record-template.docx"
       ],
-      "bytes": 11357,
-      "sha256": "29037b94d8fce1932a470e7932d9b9fadf4d4eb957ad0061f6c795fdf9997098"
+      "bytes": 11417,
+      "sha256": "b73f100a364f2cd363ab547c1336f085fbaaa5389caea805abd80e1eac7fa2b4"
     },
     {
       "filename": "acceptance-tests.xlsx",
       "purpose": "The 24 tests and their parts, all shipped as NOT RUN",
       "chapters": "21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "acceptance-tests.xlsx"
       ],
-      "bytes": 13088,
-      "sha256": "0ed2a85f12c992a945aabc404963ae91f61d3e76764dc7710d220d490585c356"
+      "bytes": 16884,
+      "sha256": "c6584d4f6bb39751943f8cbc508ec716ba45b4aa49131eacffc03059c36c02d6"
     },
     {
       "filename": "production-readiness-checklist.pdf",
       "purpose": "What must be true before a real customer",
       "chapters": "21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "production-readiness-checklist.pdf"
       ],
-      "bytes": 55592,
-      "sha256": "eeba591d9e2fcf9dcbc17076702c639a6df096d4eb968f59bf79af54ce46d2a8"
+      "bytes": 57994,
+      "sha256": "d1ba9936b5218804f8953fe5dedfb698a2a2a3f919aeb74e12cb9da4ba25cd4b"
     },
     {
       "filename": "first-30-days-plan.pdf",
       "purpose": "A suggested pace",
       "chapters": "1-21",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "covers": [
         "first-30-days-plan.pdf"
       ],
-      "bytes": 54503,
-      "sha256": "5257cf936e737a5983812a537fe14682b85c74318230778ecdc0c6629a04bca4"
+      "bytes": 54505,
+      "sha256": "7b38626f52aac5f3ccfe6a49e74cb1acefed2e00042a2ca78c9a823ba66dbbf6"
     }
   ]
 }

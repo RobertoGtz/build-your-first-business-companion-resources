@@ -1,6 +1,6 @@
 # Automation Contracts
 
-*Build Your First Business with AI. Companion resource, version 1.0.0. Chapters: 14.*
+*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 14.*
 
 Nothing here was run by the author in a live account. Your own run is the evidence.
 
@@ -74,7 +74,7 @@ Retired. V1 tested it but never built it; reconciliation stays manual (Chapter 1
 | Trigger | a new answer to the form (Google Forms, Watch Responses) |
 | Input | Response ID, creation time and the permission answer |
 | Preconditions | the Work queue tab exists, the Google connections are authorized, Process data in order is on |
-| Steps | keep answers with permission YES, search Work queue for the request_id, add one row only when the search finds nothing |
+| Steps | keep answers with permission YES, search Work queue for the request_id, add one row only when Total number of bundles is 0; a search that fails stops the run and adds nothing |
 | Output | one Work queue row with task_status TO CHECK |
 | Side effect | one new row; nothing is sent to a customer |
 | Human approval | payment eligibility and plan approval stay with the founder |
@@ -83,7 +83,8 @@ Retired. V1 tested it but never built it; reconciliation stays manual (Chapter 1
 | Recovery | turn the scenario off, compare, add the missing row with its request_id, turn it on, run again |
 | Fallback | the founder adds the row by hand while the scenario is off |
 | Cost | free plan includes 1,000 credits a month; one new answer uses 3 (trigger, search, add); an empty check uses none according to the page read on 2026-12-23 |
-| Evidence | sandbox execution by the reader |
+| Zero result | {'signal': 'Total number of bundles', 'operator': 'numeric, equal to', 'value': 0, 'official_page': 'https://apps.make.com/linkedin-lead-forms-use-case, read 2026-12-23: a search that finds nothing shows Total number of bundles 0, and the filter tests numeric equal to 0', 'also': 'forum of Make users, thread 114041, August to September 2026: three people report the same', 'reader_check': 'look at the output of the first run on an empty queue; without a line Total number of bundles 0 the design is not proven and the list is kept by hand', 'search_error': 'is not an empty result; no error handler may turn it into one'} |
+| Evidence | sandbox execution by the reader; the publisher did not run it |
 
 ## What stays manual
 
@@ -94,7 +95,7 @@ Retired. V1 tested it but never built it; reconciliation stays manual (Chapter 1
 
 ## Recovery drill (test BIZ-AT-18)
 
-1. **Prepare the failure.** Turn the scenario off if it has a schedule. Between Search Rows and Add a Row, insert the module **JSON**, **Parse JSON**. In its text field, type `this will fail`. Check that the filter "equal to 0" is still in front of it. Save.
+1. **Prepare the failure.** Turn the scenario off if it has a schedule, and wait until no run is in progress. Between Search Rows and Add a Row, insert the module **JSON**, **Parse JSON**. In its text field, type `this will fail`. Check that the filter "equal to 0" is still in front of it. Save.
 2. **Cause it.** Submit a new response with permission YES and click **Run once**.
 3. **See it.** Make shows an error. Open **History**, open the entry and find the Response ID of the request. If there is no error, stop: your test has not begun.
 4. **Look at the damage.** The answer is still in Google Forms. The Work queue has no row for it.

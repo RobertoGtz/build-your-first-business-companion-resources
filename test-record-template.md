@@ -1,6 +1,6 @@
 # Test Record
 
-*Build Your First Business with AI. Companion resource, version 1.0.0. Chapters: 21.*
+*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 21.*
 
 One record for each test, and one for each part. The workbook acceptance-tests.xlsx holds the same fields.
 
@@ -13,12 +13,14 @@ Test data: [ ]
 Steps: [ ]
 Expected: [ ]
 How many times: [ ]
+plans CANCELED
 Must not happen: [ ]
 Actual result: [what you saw]
 Verdict: [PASS / FAIL / NOT RUN / NOT VERIFIED / NOT APPLICABLE]
 Reason, if it is not PASS: [ ]
 Evidence: [screenshot or row, with date and place; OBSERVED or SIMULATED]
 Afterward: [ ]
+Scope: one payment, one customer, one full refund
 What this does not show: [ ]
 ```
 
@@ -32,12 +34,14 @@ Before you start: O-002 is PAID; D-007 and D-008 are AUTHORIZED
 Test data: O-002, USD 25.00
 Steps: name the plans, block, refund by payment ID, look, update
 Expected: REFUNDED only after Stripe shows the refund
-How many times: one refund in Stripe, two plans CANCELED
+How many times: one refund in Stripe, one row in the Refund log, two
+plans CANCELED
 Must not happen: a plan sent for O-002; any change in O-001
 Actual result: [what you saw]
 Verdict: [PASS / FAIL / NOT RUN / NOT VERIFIED / NOT APPLICABLE]
 Reason, if it is not PASS: [ ]
 Evidence: [screenshot or row, with date and place; OBSERVED or SIMULATED]
 Afterward: nothing to clean; keep the rows with the run
+Scope: one payment, one customer, one full refund
 What this does not show: how a live refund reaches a bank
 ```

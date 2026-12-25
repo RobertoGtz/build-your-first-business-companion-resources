@@ -1,6 +1,6 @@
 # Outreach Templates
 
-*Build Your First Business with AI. Companion resource, version 1.0.0. Chapters: 4, 16, 17.*
+*Build Your First Business with AI. Companion resource, version 1.1.0. Chapters: 4, 16, 17.*
 
 Send one message and at most one follow-up. Write only to people who may hear from you, and stop at the first no. Every message needs your real name, the price, a postal address where the law asks for one, and an easy way out.
 
@@ -19,8 +19,8 @@ week, by email. It costs USD 25, once, and does not renew. It cannot
 cover allergies or medical diets.
 
 If you are interested, reply and I will send details. If not, no answer
-is needed, and I will not write about it again. To get no more emails
-from me, reply "stop."
+is needed. I may send one short reminder next week, and that will be the
+last message about it. To get no emails at all, reply "stop."
 
 [Your name], FirstBiz
 [Your valid postal address]
